@@ -8,6 +8,9 @@
   const STORAGE_THEME = "taieb_lexpert_theme";
   const STORAGE_LANG = "taieb_lexpert_lang";
 
+  // Set your Back Office web application URL here once ready (e.g. "https://admin.taieb-lexpert.com")
+  const BACK_OFFICE_URL = "";
+
   const THEMES = {
     "terre-et-olivier": { fr: "Terre Nocturne", ar: "الليل الترابي", icon: "moon" },
     "terre-nocturne": { fr: "Terre et Olivier", ar: "أرض وزيتون", icon: "sun" }
@@ -153,6 +156,37 @@
       document.addEventListener("keydown", (e) => {
         if (e.key === "Escape" && drawer.classList.contains("is-open")) {
           setDrawerOpen(false);
+        }
+      });
+    }
+
+    // Back Office button: links directly once BACK_OFFICE_URL is set, otherwise shows sober notice modal
+    const boModal = document.getElementById("backoffice-modal");
+    const boLinks = document.querySelectorAll("[data-backoffice-link]");
+    boLinks.forEach((el) => {
+      if (BACK_OFFICE_URL) {
+        el.setAttribute("href", BACK_OFFICE_URL);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      } else {
+        el.addEventListener("click", (e) => {
+          e.preventDefault();
+          if (drawer && drawer.classList.contains("is-open") && menuBtn) {
+            menuBtn.click();
+          }
+          if (boModal) boModal.classList.add("is-open");
+        });
+      }
+    });
+    if (boModal) {
+      boModal.addEventListener("click", (e) => {
+        if (e.target === boModal || e.target.closest("[data-bo-close]")) {
+          boModal.classList.remove("is-open");
+        }
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && boModal.classList.contains("is-open")) {
+          boModal.classList.remove("is-open");
         }
       });
     }
