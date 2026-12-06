@@ -76,7 +76,7 @@
   --font-display: var(--font-serif-fr);
   --font-body: var(--font-sans-fr);
   --font-label: var(--font-label-fr);
-  --max-width: 1220px;
+  --max-width: 1280px;
   --header-height: 92px;
   --radius-sm: 2px;
 }
@@ -247,20 +247,53 @@ img, svg {
 .site-nav {
   display: flex;
   align-items: center;
-  gap: clamp(0.85rem, 1.45vw, 1.4rem);
+  gap: clamp(0.65rem, 1.15vw, 1.15rem);
 }
 
 .nav-link {
   position: relative;
   font-family: var(--font-label);
-  font-size: 0.72rem;
+  font-size: 0.7rem;
   font-weight: 500;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-secondary);
   padding-block: 0.35rem;
   transition: color 0.2s ease;
   white-space: nowrap;
+}
+
+.nav-backoffice-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  height: 32px;
+  padding-inline: 0.72rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--ink-primary);
+  font-family: var(--font-label);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-backoffice-btn:hover {
+  background: var(--ink-primary);
+  color: var(--bg-page);
+  border-color: var(--ink-primary);
+}
+
+html[dir="rtl"] .nav-backoffice-btn {
+  font-size: 0.92rem;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 html[dir="rtl"] .nav-link {
@@ -1174,6 +1207,65 @@ html[dir="rtl"] .mobile-drawer .nav-link {
   color: var(--ink-primary);
 }
 
+.mobile-drawer .nav-backoffice-btn {
+  margin-top: 0.85rem;
+  height: 44px;
+  width: 100%;
+  justify-content: center;
+  font-size: 0.78rem;
+}
+
+html[dir="rtl"] .mobile-drawer .nav-backoffice-btn {
+  font-size: 1rem;
+}
+
+/* Sober Back Office Notice Modal (shown until BACK_OFFICE_URL is configured) */
+.bo-modal-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: rgba(15, 18, 13, 0.52);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.bo-modal-backdrop.is-open {
+  display: flex;
+}
+
+.bo-modal {
+  width: 100%;
+  max-width: 440px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 1.75rem;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.22);
+}
+
+.bo-modal__title {
+  margin: 0.45rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+.bo-modal__body {
+  margin: 0 0 1.4rem;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+.bo-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
 .mobile-drawer-controls {
   display: flex;
   align-items: center;
@@ -1198,7 +1290,20 @@ html[dir="rtl"] .mobile-drawer .nav-link {
 }
 
 /* Responsive Breakpoints */
-@media (max-width: 1100px) {
+@media (max-width: 1360px) {
+  .site-header .container {
+    padding-inline: clamp(1rem, 2.2vw, 2rem);
+  }
+  .site-header .theme-btn-desktop {
+    width: 36px;
+    padding-inline: 0;
+  }
+  .site-header .theme-btn-desktop .theme-label-text {
+    display: none;
+  }
+}
+
+@media (max-width: 1180px) {
   .site-header .site-nav {
     display: none;
   }
