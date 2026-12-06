@@ -1,0 +1,234 @@
+[
+  {
+    "id": "tpl-civil-damage",
+    "code": "TPL-CIV-DMG",
+    "title_ar": "تقرير اختبار مدني: معاينة مضرة الجوار ورسم بياني هندسي",
+    "title_fr": "Rapport d'Expertise Civile : Troubles de Voisinage & Relevé Géométrique",
+    "category": "CIVIL_DAMAGE",
+    "court_tier_code": "FIRST_INSTANCE",
+    "legal_basis_ar": "م م م ت (الفصول 101–113 مكرر) — الدائرة المدنية",
+    "legal_basis_fr": "CPCC (Art. 101–113 bis) — Chambre Civile",
+    "description_ar": "نموذج كامل لقضايا المضرة العقارية والإنشائية بين الجيران: استدعاء بالبريد المضمون (RR...TN)، محضر التوجه والحضور ببيانات بطاقة التعريف، التشخيص الميداني والمثالين البيانيين (vue de profil / vue de haut)، الرأي الفني، وتقدير كلفة رفع المضرة.",
+    "description_fr": "Modèle complet pour litiges de voisinage et désordres bâtis/arboricoles : convocations par lettre recommandée avec AR (RR...TN), constat de présence (CIN), diagnostic technique avec coupes (vue de profil / vue de haut), avis technique et chiffrage de remise en état.",
+    "sections": [
+      {
+        "key": "cover",
+        "title_ar": "صفحة الطالع والمحكمة",
+        "title_fr": "Page de Garde & Juridiction",
+        "direction": "rtl",
+        "content_ar": "{{COURT_NAME_AR}}\n{{CHAMBER_AR}} | القضية عدد {{CASE_NUMBER}}\nالخبير العدلي المنتدب: {{EXPERT_NAME_AR}} — {{EXPERT_SPECIALTY_AR}}",
+        "content_fr": "{{COURT_NAME_FR}}\n{{CHAMBER_FR}} | Affaire n° {{CASE_NUMBER}}\nExpert Judiciaire commis : {{EXPERT_NAME_FR}}"
+      },
+      {
+        "key": "summons",
+        "title_ar": "استدعاء طرفي النزاع",
+        "title_fr": "Convocation des Parties (Contradictoire)",
+        "direction": "rtl",
+        "content_ar": "لقد تم استدعاء المدعى عليه طبق الإجراءات القانونية بواسطة رسالة مضمونة الوصول مع الإعلام بالبلوغ بها نسخة من المأمورية واستدعاء لإنجازها مسجلة تحت عدد {{TRACKING_DEFENDANT}} (ملحق عدد 3).\nكما تم في نفس اليوم استدعاء المدعي بواسطة رسالة مضمونة الوصول مع الإعلام بالبلوغ مسجلة تحت عدد {{TRACKING_PLAINTIFF}} (ملحق عدد 4).\nوحدد موعد الاختبار بمحل النزاع على الساعة {{INSPECTION_TIME}}.",
+        "content_fr": "Les parties ont été régulièrement convoquées par lettres recommandées avec accusé de réception comportant copie de la mission (codes La Poste Tunisienne : {{TRACKING_DEFENDANT}} et {{TRACKING_PLAINTIFF}})."
+      },
+      {
+        "key": "attendance",
+        "title_ar": "التوجه والحضور",
+        "title_fr": "Transport sur les Lieux & Feuille de Présence",
+        "direction": "rtl",
+        "content_ar": "وبالتاريخ والساعة المحددين وبموقع محل النزاع الكائن بـ {{PARCEL_LOCATION_AR}}، حضر الأطراف المبينون ببطاقة الحضور (ملحق عدد 5) بعد التثبت من بطاقات التعريف الوطنية وأمضوا على محضر الحضور.",
+        "content_fr": "Transport effectué sur les lieux sis à {{PARCEL_LOCATION_FR}}. Identités vérifiées par CIN et signatures recueillies sur la feuille de présence (Annexe n° 5)."
+      },
+      {
+        "key": "diagnosis",
+        "title_ar": "التشخيص والمعاينة الميدانية والبيانات الهندسية",
+        "title_fr": "Diagnostic, Constat de Terrain & Relevés Techniques",
+        "direction": "mixed",
+        "content_ar": "الموقع: يقع محل النزاع بـ {{PARCEL_LOCATION_AR}}.\nالمعاينة الميدانية: توثيق أبعاد الجدران والفواصل (vue de profil / vue de haut)، حالة التلبيس (joint / ليقة)، آثار الرطوبة والمسافات الفاصلة بالأمتار والسنتيمترات.",
+        "content_fr": "Relevé technique mixte : vue de profil des murs mitoyens, mesure de l'interstice, relevé d'humidité et distance des racines/plantations par rapport aux fondations."
+      },
+      {
+        "key": "technical_opinion",
+        "title_ar": "المضرة المتظلم منها والرأي الفنّي",
+        "title_fr": "Préjudice Allégué & Avis Technique",
+        "direction": "rtl",
+        "content_ar": "تتمثل المضرة المتظلم منها في {{ALLEGED_DAMAGE_AR}}.\nالرأي الفني: تحليل السببية التقنية وتأثير العوامل النباتية أو الإنشائية على الأسس والجدران على المدى القريب والمتوسط.",
+        "content_fr": "Analyse de causalité technique entre les plantations/ouvrages litigieux et les désordres constatés (fissurations, infiltrations, humidité)."
+      },
+      {
+        "key": "dires_response",
+        "title_ar": "الردّ على ملاحظات الأطراف (Réponse aux dires)",
+        "title_fr": "Réponse aux Dires et Observations des Conseils",
+        "direction": "mixed",
+        "content_ar": "{{AUTO_COMPILED_DIRES}}",
+        "content_fr": "{{AUTO_COMPILED_DIRES}}"
+      },
+      {
+        "key": "remediation",
+        "title_ar": "كيفية رفع المضرة والمصاريف اللازمة والخاتمة",
+        "title_fr": "Mesures de Remise en État, Chiffrage & Conclusions",
+        "direction": "rtl",
+        "content_ar": "في صورة القضاء لصالح الدعوى فإنّي أقترح على الجناب التدابير الفنية اللازمة لرفع المضرة وتقدّر كلفتها الجملية كما هو مفصّل بالجدول التقديري.\nهذا ما تحقق لديّ وما أمكن إنجازه حسب الخبرة والاجتهاد أقدمه للجناب ضمن هذا التقرير ولكم سديد الرأي والنظر والسلام.",
+        "content_fr": "Sous réserve de l'appréciation souveraine du Tribunal, les travaux de remise en état sont chiffrés conformément au bordereau estimatif ci-joint."
+      }
+    ]
+  },
+  {
+    "id": "tpl-possessory-way",
+    "code": "TPL-CANT-POS",
+    "title_ar": "تقرير اختبار حوزي (كف شغب / ممر فلاحي — محكمة الناحية)",
+    "title_fr": "Rapport d'Expertise Possessoire : Trouble de Jouissance & Passage Agricole",
+    "category": "POSSESSORY_DISPUTE",
+    "court_tier_code": "CANTONAL",
+    "legal_basis_ar": "الفصول 51 وما بعده من مجلة المرافعات المدنية والتجارية (دعوى حوزية)",
+    "legal_basis_fr": "CPCC Art. 51 et suivants — Action Possessoire (Tribunal Cantonal)",
+    "description_ar": "نموذج مخصص للدعاوى الحوزية وكف الشغب أمام محاكم الناحية: التذكير الحرفي بعريضة الدعوى، تشخيص الموقع والحدود الأربعة (قبلة، شرقا، جوفا، غربا)، القيس وسلم المثال البياني (1/250)، توصيف الشغب وجدول مصاريف إرجاع الحالة لما كانت عليه.",
+    "description_fr": "Modèle dédié aux actions possessoires et entraves à un passage agricole devant le Tribunal Cantonal : rappel verbatim de la requête, délimitation des 4 confronts cardinaux, métrés au 1/250e, qualification du trouble et devis détaillé de déblaiement.",
+    "sections": [
+      {
+        "key": "petition_recall",
+        "title_ar": "موضوع الدعوى والتذكير الحرفي بالمأمورية",
+        "title_fr": "Objet du Litige & Rappel Verbatim de la Mission",
+        "direction": "rtl",
+        "content_ar": "لقد جاء في عريضة الدعوى ما نصه حرفيا ما يلي: يطالب المدعي طبقا للفصول 51 وما بعده من م م م ت بإجراء بحث حوزي على العين بمساعدة خبير في الفلاحة لتشخيص محل النزاع حدا وموقعا ومساحة وإلزام المطلوبين بكف شغبهم وإرجاع الحالة لما كانت عليه.",
+        "content_fr": "Rappel de la requête introductive d'instance fondée sur les articles 51 et suivants du CPCC aux fins de constat de trouble possessoire sur un passage agricole."
+      },
+      {
+        "key": "boundaries",
+        "title_ar": "التشخيص: الموقع والحدود الأربعة والمحتوى والقيس",
+        "title_fr": "Identification : Localisation, Confronts, Contenu & Métrés",
+        "direction": "rtl",
+        "content_ar": "1- الموقع: {{PARCEL_LOCATION_AR}}\n2- الحدود:\n• قبلة: {{BOUNDARY_SOUTH}}\n• شرقا: {{BOUNDARY_EAST}}\n• جوفا: {{BOUNDARY_NORTH}}\n• غربا: {{BOUNDARY_WEST}}\n3- المحتوى والأقيسة: الطول والعرض بالأمتار (سلم المثال البياني 1/250).",
+        "content_fr": "Délimitation cadastrale selon les quatre orientations (Sud/Qibla, Est, Nord/Jawf, Ouest), inventaire des obstacles constatés et levé métrique à l'échelle 1/250."
+      },
+      {
+        "key": "disturbance",
+        "title_ar": "الشغب المتظلم منه وكيفية رفعه والمصاريف اللازمة",
+        "title_fr": "Qualification du Trouble & Coûts de Remise en État",
+        "direction": "rtl",
+        "content_ar": "تتمثل وقائع الشغب في سدّ الممر الفلاحي مما تعذر معه ولوج المدعي إلى عقاره.\nتقدّر كلفة إزالة العوائق ونقل الأنقاض حسب جدول المصاريف المفصل بالدينار التونسي.",
+        "content_fr": "Chiffrage des journées de main-d'œuvre et du transport des déblais pour le rétablissement intégral de la servitude de passage."
+      },
+      {
+        "key": "dires_response",
+        "title_ar": "الردّ على ملاحظات الأطراف (Réponse aux dires)",
+        "title_fr": "Réponse aux Dires des Parties",
+        "direction": "mixed",
+        "content_ar": "{{AUTO_COMPILED_DIRES}}",
+        "content_fr": "{{AUTO_COMPILED_DIRES}}"
+      },
+      {
+        "key": "conclusion",
+        "title_ar": "الخاتمة والتوقيع",
+        "title_fr": "Conclusions & Signature de l'Expert",
+        "direction": "rtl",
+        "content_ar": "هذا ما تحقق لديّ وما أمكن إنجازه حسب الخبرة والاجتهاد أقدمه للجناب ضمن هذا التقرير ولكم سديد الرأي والنظر والسلام.",
+        "content_fr": "Tel est mon rapport dressé en honneur et conscience pour servir et valoir ce que de droit devant la juridiction."
+      }
+    ]
+  },
+  {
+    "id": "tpl-estate-valuation",
+    "code": "TPL-EST-VAL",
+    "title_ar": "تقرير اختبار استحقاقي: تطبيق المؤيدات وتقدير القيمة وتوزيع المنابات نقدا",
+    "title_fr": "Rapport d'Expertise Pétitoire : Application des Titres, Évaluation & Partage",
+    "category": "ESTATE_VALUATION",
+    "court_tier_code": "FIRST_INSTANCE",
+    "legal_basis_ar": "الدائرة الاستحقاقية — مجلة الحقوق العينية ومجلة الأحوال الشخصية",
+    "legal_basis_fr": "Chambre Pétitoire — Code des Droits Réels & Partage Successoral",
+    "description_ar": "نموذج شامل لقضايا الاستحقاق والميراث وتقويم الأراضي الفلاحية (أصول الزيتون بالغة الإطعام / حويل / حديث الغراسة واللوز): استدعاء رسمي، إحداثيات GPS دقيقة، تطبيق عقود الحجة العادلة، جدول التقييم التفصيلي بالدينار، وجدول توزيع المنابات الشرعية نقدا.",
+    "description_fr": "Modèle complet pour actions pétitoires et partages successoraux agricoles : convocation officielle, coordonnées GPS DMS, application des actes notariés (Hojja Adila), barème d'évaluation foncière et arboricole (oliviers adultes/jeunes, amandiers) et répartition des quotes-parts légales en TND.",
+    "sections": [
+      {
+        "key": "formal_summons",
+        "title_ar": "نص الاستدعاء الرسمي وأطراف النزاع",
+        "title_fr": "Texte de Convocation & Identification des Parties/Héritiers",
+        "direction": "rtl",
+        "content_ar": "عملا بالمأمورية الصادرة عن {{COURT_NAME_AR}} في القضية عدد {{CASE_NUMBER}}، يشرفني استدعاؤكم لحضور عملية الاختبار بمحل النزاع مصحوبين ببطاقة التعريف الوطنية وبكافة المؤيدات القانونية.",
+        "content_fr": "En exécution de la mission ordonnée par {{COURT_NAME_FR}} (Affaire {{CASE_NUMBER}}), convocation des héritiers et défendeurs munis de leurs CIN et titres de propriété."
+      },
+      {
+        "key": "site_gps_boundaries",
+        "title_ar": "التشخيص: الموقع، الإحداثيات الجغرافية، الحدود والمساحة والمحتوى",
+        "title_fr": "Diagnostic : Localisation, GPS DMS, Limites, Superficie & Plantations",
+        "direction": "rtl",
+        "content_ar": "1- الموقع والإحداثيات الجغرافية (GPS): {{GPS_DMS}}\n2- الحدود الأربعة وملاحظات تجسيمها (خندق Tranchée، حديد مشبك Grillage، ستائر ترابية).\n3- المساحة الجملية بالمتر المربع وإحصاء أصول الزيتون (بالغة الإطعام / حويل / حديث الغراسة) واللوز.",
+        "content_fr": "Coordonnées GPS vérifiées, matérialisation physique des limites (tranchée, grillage, talus), superficie totale en m² et inventaire arboricole détaillé."
+      },
+      {
+        "key": "deed_application",
+        "title_ar": "تطبيق المؤيدات (الحجج العادلة وعقود البيع المسجلة)",
+        "title_fr": "Application des Titres de Propriété & Actes Notariés",
+        "direction": "rtl",
+        "content_ar": "عرض عقود البيع بالحجة العادلة المسجلة بالقباضة المالية مع المقارنة التفصيلية بين حدود العقد والوضع الفعلي على العين وتحديد مدى الانطباق.",
+        "content_fr": "Analyse comparative entre les actes notariés enregistrés à la Recette des Finances et les limites physiques relevées sur site."
+      },
+      {
+        "key": "valuation_and_shares",
+        "title_ar": "تقدير قيمة محل النزاع وتوزيع المنابات نقدا",
+        "title_fr": "Évaluation Foncière & Répartition des Quotes-Parts en Numéraire",
+        "direction": "mixed",
+        "content_ar": "تقدير القيمة الجملية للأرضية والأشجار حسب الأسعار المتداولة بالمنطقة وتوزيع المنابات الشرعية بين المستحقين وفق الأحكام الابتدائية والاستئنافية المضمنة بالملف.",
+        "content_fr": "Tableau d'évaluation unitaire (terrain au m² + arbres par catégorie productive) et ventilation mathématique des quotes-parts successorales."
+      },
+      {
+        "key": "dires_response",
+        "title_ar": "الردّ على ملاحظات الأطراف (Réponse aux dires)",
+        "title_fr": "Réponse aux Dires et Observations",
+        "direction": "mixed",
+        "content_ar": "{{AUTO_COMPILED_DIRES}}",
+        "content_fr": "{{AUTO_COMPILED_DIRES}}"
+      }
+    ]
+  },
+  {
+    "id": "tpl-harvest-ownership",
+    "code": "TPL-AGR-HARV",
+    "title_ar": "تقرير اختبار عدلي فلاحي: ثبوت الملكية ومصاريف الجني والإنتاج الصافي",
+    "title_fr": "Rapport d'Expertise Agricole : Possession, Frais de Récolte & Produit Net",
+    "category": "AGRICULTURAL_HARVEST",
+    "court_tier_code": "REAL_ESTATE",
+    "legal_basis_ar": "الفصل 22 من مجلة الحقوق العينية — الاستدعاء عبر عدل منفذ وتقويم الصابة",
+    "legal_basis_fr": "Code des Droits Réels Art. 22 — Signification Huissier & Valorisation Récolte",
+    "description_ar": "نموذج الاختبار الفلاحي المتكامل: استدعاء عبر عدل منفذ، جدول قياس الأضلاع الأربعة والمساحة، تطبيق العقود وإشهادات الشهود، احتساب مصاريف الجني (30% للإنتاج العادي أو 40% للإنتاج الضعيف حسب معدل الكغ/أصل)، وتحديد قيمة الإنتاج الصافي بالمليم.",
+    "description_fr": "Modèle d'expertise agricole complète : signification par Huissier-Notaire, relevé des 4 côtés de la parcelle, application des titres et témoignages, calcul des frais de cueillette (30 % rendement normal vs 40 % faible rendement en kg/pied) et valeur nette de la récolte au millime près.",
+    "sections": [
+      {
+        "key": "bailiff_summons",
+        "title_ar": "موضوع الدعوى والاستدعاء عبر عدل منفذ والحضور",
+        "title_fr": "Objet, Signification par Huissier-Notaire & Présence",
+        "direction": "rtl",
+        "content_ar": "إعلام المعروض ضده بالإذن والاستدعاء لحضور عملية الاختبار بواسطة عدل منفذ (محضر الإعلام ومحضر الاستدعاء)، وتوثيق الحضور ببطاقات التعريف الوطنية.",
+        "content_fr": "Signification de l'ordonnance et convocation par exploit d'Huissier-Notaire, puis enregistrement des présences sur les lieux."
+      },
+      {
+        "key": "parcel_sides",
+        "title_ar": "التشخيص: الموقع والحدود وجدول قياس الأضلاع الأربعة",
+        "title_fr": "Diagnostic : Localisation, Confronts & Tableau des 4 Côtés",
+        "direction": "mixed",
+        "content_ar": "توثيق الإحداثيات الجغرافية والحدود بذكر الطرفين وقياس الأضلاع الأربعة (القبلي، الشرقي، الجوفي، الغربي) لاستخراج المساحة الدقيقة بالمتر المربع.",
+        "content_fr": "Mesures laser des quatre côtés de la parcelle (Sud, Est, Nord, Ouest) et calcul géométrique de la superficie exacte."
+      },
+      {
+        "key": "deeds_and_witnesses",
+        "title_ar": "تطبيق المؤيدات وإشهاد ثبوت الملكية",
+        "title_fr": "Application des Actes Notariés & Témoignages de Possession",
+        "direction": "rtl",
+        "content_ar": "مطابقة عقود الحجة العادلة وإشهادات الشهود المضمنة بالملف على الواقع الميداني ورصد أي فوارق في عدد الأصول أو الحدود.",
+        "content_fr": "Vérification sur site de la concordance entre les titres notariés, les attestations de possession continue (Art. 22 CDR) et le comptage arboricole."
+      },
+      {
+        "key": "harvest_net_value",
+        "title_ar": "مصاريف الجني وقيمة الإنتاج الصافي",
+        "title_fr": "Frais de Récolte (30%/40%) & Valeur de la Production Nette",
+        "direction": "mixed",
+        "content_ar": "تمثل مصاريف الجني وما تبعها من نقل وتنقل ومعدات وإعاشة نسبة 30% من الإنتاج إذا كان الإنتاج جيدا أو عاديا و40% إذا كان الإنتاج ضعيفا. وتُحتسب القيمة الصافية بطرح مصاريف الجني من القيمة الجملية للصابة مع التفقيط بالحروف.",
+        "content_fr": "Calcul du rendement moyen par olivier (kg/pied) déterminant le taux normatif des frais de cueillette (30 % vs 40 %) et le produit net en TND (millimes)."
+      },
+      {
+        "key": "dires_response",
+        "title_ar": "الردّ على ملاحظات الأطراف والخاتمة",
+        "title_fr": "Réponse aux Dires & Conclusions Finales",
+        "direction": "mixed",
+        "content_ar": "{{AUTO_COMPILED_DIRES}}\n\nهذا ما تحقق لديّ وما أمكن إنجازه حسب الخبرة والاجتهاد، والسلام.",
+        "content_fr": "{{AUTO_COMPILED_DIRES}}"
+      }
+    ]
+  }
+]
