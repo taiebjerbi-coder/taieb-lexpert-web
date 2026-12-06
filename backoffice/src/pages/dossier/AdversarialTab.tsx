@@ -85,7 +85,6 @@ export function AdversarialTab({detail, onUpdated}: Props) {
         dossierId: detail.dossier.id,
         summonsId,
         deliveryStatus: nextStatus,
-        sendSmsReminder: true,
         role,
       });
       onUpdated(next);
