@@ -9,7 +9,7 @@
   const STORAGE_LANG = "taieb_lexpert_lang";
 
   // Set your Back Office web application URL here once ready (e.g. "https://admin.taieb-lexpert.com")
-  const BACK_OFFICE_URL = "";
+  const BACK_OFFICE_URL = "/admin";
 
   const THEMES = {
     "terre-et-olivier": { fr: "Terre Nocturne", ar: "الليل الترابي", icon: "moon" },
